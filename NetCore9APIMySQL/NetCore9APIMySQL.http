@@ -1,0 +1,6 @@
+@NetCore9APIMySQL_HostAddress = http://localhost:5042
+
+GET {{NetCore9APIMySQL_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
